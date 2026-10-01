@@ -24,7 +24,7 @@ lib/
 
 test/                    # por módulo + audit_probe* (entradas extremas)
 tool/                    # generate_icon.py, install_release.sh
-.github/workflows/       # ci.yml e release.yml ([[CI-e-release]])
+.github/workflows/       # ci.yml e release.yml (build + Release a cada tag)
 ```
 
 Duas observações que a árvore sozinha não dá: **`lib/` não tem subpastas
