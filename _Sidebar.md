@@ -7,19 +7,19 @@
 - [[Guia-de-uso]]
 - [[Backup-e-privacidade]]
 
-**Desenvolver** — *em construção*
+**Desenvolver**
 
-- Arquitetura
-- Modelo de dados
-- Parser de cupom
-- Internacionalização
-- Segurança do app
-- Testes
+- [[Arquitetura]]
+- [[Modelo-de-dados]]
+- [[Parser-de-cupom]]
+- [[Internacionalização]]
+- [[Segurança-do-app]]
+- [[Testes]]
 
 **Manter** — *em construção*
 
-- CI e release
-- Estrutura e convenções
+- [[CI-e-release]]
+- [[Estrutura-e-convenções]]
 - Solução de problemas
 - Roadmap e status
 - Decisões de arquitetura
