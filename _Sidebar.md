@@ -16,11 +16,11 @@
 - [[Segurança-do-app]]
 - [[Testes]]
 
-**Manter** — *em construção*
+**Manter**
 
 - [[CI-e-release]]
 - [[Estrutura-e-convenções]]
-- Solução de problemas
-- Roadmap e status
-- Decisões de arquitetura
-- Como contribuir
+- [[Solução-de-problemas]]
+- [[Roadmap-e-status]]
+- [[Decisões-de-arquitetura]]
+- [[Como-contribuir]]
