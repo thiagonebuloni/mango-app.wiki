@@ -19,9 +19,12 @@ tem nem permissão de internet.
 | Entender **backup, privacidade e onde ficam os dados** | [[Backup-e-privacidade]] |
 | **Mandar bem no app** (cupom, parcelas, categorias, relatórios) | [[Guia-de-uso]] |
 
-> As páginas de desenvolvedor — arquitetura, modelo de dados, parser de cupom,
-> internacionalização, testes, CI e release — ainda estão em construção. Veja a
-> sidebar para a lista do que vem por aí.
+> Todas as páginas estão prontas: as de **desenvolvedor** (arquitetura, modelo
+> de dados, parser de cupom, internacionalização, segurança, testes) e as de
+> **mantenedor** (CI e release, estrutura e convenções, solução de problemas,
+> roadmap, decisões de arquitetura, como contribuir) — na sidebar. A política
+> de privacidade também tem página própria em
+> <https://thiagonebuloni.github.io/mango-app/privacidade/>.
 
 ## O que o app faz
 

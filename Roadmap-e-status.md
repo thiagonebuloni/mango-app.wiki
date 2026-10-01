@@ -31,6 +31,10 @@ Release do GitHub herda as notas ([[CI-e-release]]).
 - **Manutenção:** CI a cada push, Release automática por tag com APK assinado e
   validado, Flutter fixado ([[CI-e-release]]).
 - **Documentação:** esta wiki (uso + desenvolvedor) e o README.
+- **Site estático:** landing + política de privacidade publicados em
+  <https://thiagonebuloni.github.io/mango-app/> — a URL pública que o Play
+  Console pede; o CI compara a cópia publicada com o `PRIVACIDADE.md` do
+  repositório e falha se divergirem.
 
 ## Em aberto
 
@@ -39,9 +43,6 @@ Release do GitHub herda as notas ([[CI-e-release]]).
   certificados (câmera, fotos, Face ID) e o ML Kit pede iOS ≥ 15.5, mas **não
   há build publicado** e o desbloqueio por biometria em iOS **não foi
   testado**. Enquanto a issue estiver aberta, iOS é experimento, não alvo.
-- **GitHub Pages** (fim desta fase de documentação): publicar PRIVACIDADE.md e a
-  wiki como páginas — o Play Console exige uma URL pública para a política de
-  privacidade (README, seção *Licença e privacidade*).
 - **Extensão de IA** (`lib/services/ai_fallback.dart`): existe como ponto de
   extensão, **desligada por padrão** e fora da rede do app. Só entra se um dia
   der para fazer offline — ligar com rede seria incompatível com a promessa do
